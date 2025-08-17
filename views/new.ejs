@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>create new post</title>
+    <style>
+        body{
+             margin: 0;
+             height: 100vh; /* full height */
+             display: flex;
+             justify-content: center; /* horizontal center */
+             align-items: center; 
+             background-color: #ddedaa;
+             
+             font-family: cursive;
+        }
+        h1{
+            color: #bd4f6c;
+            font-family: cursive;
+            text-align: center;
+        }
+        .yourfriend{
+            margin-bottom: 30px;
+            width: 400px;
+            height: 50px;
+            text-align: center;
+            border: 2px solid black;
+            background-color: #d7816a;
+            font-family: cursive;
+            font-size: 20px;
+
+        }
+        .post ::placeholder{
+            color: black;
+        }
+        .content{
+             margin-bottom: 30px;
+            width: 400px;
+            height: 150px;
+            text-align: center;
+            border: 2px solid black;
+            background-color: #d7816a;
+            font-size: 20PX;
+            font-family: cursive;
+        }
+        
+
+        button{ 
+            width: 200px;
+            height: 50px;
+            border: 2px solid black;
+            background-color: #bd4f6c;
+            border-radius: 5px;
+            font-size: 15px;
+            font-family: cursive;
+
+        }
+
+        .button{
+            display: flex;
+            justify-content: center;
+        }
+         button:hover {
+      background: #f0cf65;
+    }
+    
+    </style>
+</head>
+<body>
+    <div class="newone">
+          <h1> Add New One </h1>
+    <form class="post" method="post" action="/posts"> 
+   
+             <input style="color: black;" class="yourfriend" type="text " placeholder=" Your Friend..." name="username">
+
+        <br>
+        <textarea class="content" name="content" placeholder="About His/Her...."></textarea> 
+        <br>
+      <div class="button">
+        
+        <button> Now you are my friend </button>
+      </div>
+    </form>
+
+    </div>
+    
+</body>
+</html>
