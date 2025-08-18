@@ -28,6 +28,11 @@ let posts = [
     } 
 ];
 
+app.get("/", (req, res) => {
+  res.render("index",{posts});
+});
+
+
 // Show all posts
 app.get("/posts", (req, res) => {
     res.render("index.ejs", { posts });
