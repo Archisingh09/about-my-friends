@@ -36,6 +36,8 @@
             font-size: 40px;
             font-family: cursive;
             outline: none;
+            
+            width: 730PX;
 
         }
         .textarea :hover{
@@ -63,6 +65,13 @@
       background: #f0cf65;
       cursor: pointer;
     }
+    .editdostname{
+        background-color: #57838f;
+        font-size: 30PX;
+        width: 730PX;
+        text-align: center;
+        
+    }
     </style>
 </head>
 <body>
@@ -70,12 +79,16 @@
     <div class="edit">
         <h1> Edit your friend's content</h1>
     <h3> Dost ki id: <%= post.id %></h3>
-    <h2 style="color: #6f1d1b;">  Your Dost Ka Naam: <%= post.username %></h2>
 
     <form method="post" action="/posts/<%= post.id %>?_method=PATCH">
-        <div class="textarea">
-            <textarea rows="6" cols="40" name="content"> <%= post.content %> </textarea>
-        </div>
+        
+            <textarea class="editdostname" name="username" id="username" rows="1" cols="30" style="color: #6f1d1b; "> <%= post.username %></textarea>
+    
+            
+           <div class="textarea">
+             <textarea rows="6" cols="30" name="content"> <%= post.content %> </textarea>
+           </div>
+  
          <div class="button-container">
     <button type="submit">submit</button>
 </div>
