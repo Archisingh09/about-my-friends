@@ -1,10 +1,9 @@
 {
   "name": "about-my-friends",
   "version": "1.0.0",
-  "main": "REST/index.js",
-
+  "main": "index.js",
   "scripts": {
-    "start": "node REST/index.js"
+    "start": "node index.js"
   },
   "dependencies": {
     "ejs": "^3.1.10",
@@ -13,6 +12,6 @@
     "uuid": "^11.1.0"
   },
   "engines": {
-    "node": "18.x"
+    "node": "20.x"
   }
 }
